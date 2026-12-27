@@ -1,36 +1,25 @@
 {
-  "generated_at": "2026-12-13T20:40:37.448588Z",
-  "data_as_of": "2026-10-01",
+  "generated_at": "2026-12-27T12:24:32.209686Z",
+  "data_as_of": "2026-11-01",
   "market_sizing": {
-    "tam_b": 35.81,
-    "sam_b": 4.89,
-    "som_m": 87.9,
+    "tam_b": 36.03,
+    "sam_b": 4.91,
+    "som_m": 88.3,
     "onyx_rev_est_mid_m": 63.0,
     "onyx_rev_est_lo_m": 50.0,
     "onyx_rev_est_hi_m": 75.0,
-    "onyx_share_pct": 1.289
+    "onyx_share_pct": 1.284
   },
   "live_indicators": {
-    "housing_starts": 1309.0,
-    "mortgage_rate": 7.24,
-    "housing_health_index": 55.8,
-    "remodel_demand_index": 85.4,
+    "housing_starts": 1191.0,
+    "mortgage_rate": 7.21,
+    "housing_health_index": 50.5,
+    "remodel_demand_index": 87.6,
     "commercial_opportunity_index": 50.0,
     "nr_spend_vs_baseline": 140.0,
     "hotel_emp_vs_baseline": 117.6
   },
   "housing_trend": [
-    {
-      "date": "2023-11",
-      "housing_starts": 1522.0,
-      "mortgage_rate": 7.22,
-      "health_index": 58.6,
-      "remodel_index": 81.5,
-      "home_price_yoy": 5.23,
-      "commercial_index": 80.0,
-      "nr_spend_baseline_pct": 140.0,
-      "hotel_emp_baseline_pct": null
-    },
     {
       "date": "2023-12",
       "housing_starts": 1504.0,
@@ -396,10 +385,10 @@
     },
     {
       "date": "2026-09",
-      "housing_starts": 1191.0,
+      "housing_starts": 1197.0,
       "mortgage_rate": 7.03,
-      "health_index": 53.8,
-      "remodel_index": 86.4,
+      "health_index": 54.0,
+      "remodel_index": 86.3,
       "home_price_yoy": 2.1,
       "commercial_index": 100.0,
       "nr_spend_baseline_pct": 140.0,
@@ -407,14 +396,25 @@
     },
     {
       "date": "2026-10",
-      "housing_starts": 1309.0,
+      "housing_starts": 1282.0,
       "mortgage_rate": 7.24,
-      "health_index": 55.8,
-      "remodel_index": 85.4,
+      "health_index": 55.1,
+      "remodel_index": 86.0,
       "home_price_yoy": null,
       "commercial_index": 100.0,
       "nr_spend_baseline_pct": 140.0,
       "hotel_emp_baseline_pct": 117.8
+    },
+    {
+      "date": "2026-11",
+      "housing_starts": 1191.0,
+      "mortgage_rate": 7.21,
+      "health_index": 50.5,
+      "remodel_index": 87.6,
+      "home_price_yoy": null,
+      "commercial_index": 70.0,
+      "nr_spend_baseline_pct": null,
+      "hotel_emp_baseline_pct": 117.6
     }
   ],
   "sources": {
